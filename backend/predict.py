@@ -8,7 +8,8 @@ from pathlib import Path
 # 1. LOAD TRAINED MODELS
 # ==========================================
 
-MODEL_PATH = Path(__file__).resolve().parent.parent / "neuroplay_models.joblib"
+BASE_DIR = Path(__file__).resolve().parent
+MODEL_PATH = BASE_DIR / "neuroplay_models.joblib"
 
 trained_models = joblib.load(MODEL_PATH)
 
